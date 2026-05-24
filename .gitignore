@@ -17,3 +17,5 @@ results_new/
 results_dinov2/
 ablation_rejection_num/
 jsons/
+
+*.mp4

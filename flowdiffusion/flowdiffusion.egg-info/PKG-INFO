@@ -1,4 +1,4 @@
-Metadata-Version: 2.1
+Metadata-Version: 2.4
 Name: flowdiffusion
 Version: 0.0.0
 Summary: diffusion toolbox for AVDC
@@ -12,3 +12,6 @@ Classifier: Programming Language :: Python :: 2.7
 Classifier: Programming Language :: Python :: 3
 Classifier: Programming Language :: Python :: 3.4
 Classifier: Programming Language :: Python :: 3.5
+Dynamic: classifier
+Dynamic: license
+Dynamic: summary

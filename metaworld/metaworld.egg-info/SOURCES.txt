@@ -754,6 +754,8 @@ metaworld/envs/assets_v2/sawyer_xyz/sawyer_box copy.xml
 metaworld/envs/assets_v2/sawyer_xyz/sawyer_box.xml
 metaworld/envs/assets_v2/sawyer_xyz/sawyer_box_slide copy.xml
 metaworld/envs/assets_v2/sawyer_xyz/sawyer_box_slide.xml
+metaworld/envs/assets_v2/sawyer_xyz/sawyer_brick_slide.xml
+metaworld/envs/assets_v2/sawyer_xyz/sawyer_brick_slide_bak.xml
 metaworld/envs/assets_v2/sawyer_xyz/sawyer_button_press.xml
 metaworld/envs/assets_v2/sawyer_xyz/sawyer_button_press_topdown.xml
 metaworld/envs/assets_v2/sawyer_xyz/sawyer_button_press_topdown_multiple.xml
@@ -897,6 +899,7 @@ metaworld/envs/mujoco/sawyer_xyz/v2/sawyer_bin_picking_v2.py
 metaworld/envs/mujoco/sawyer_xyz/v2/sawyer_box_close_v2.py
 metaworld/envs/mujoco/sawyer_xyz/v2/sawyer_box_open_v2.py
 metaworld/envs/mujoco/sawyer_xyz/v2/sawyer_box_slide_v2.py
+metaworld/envs/mujoco/sawyer_xyz/v2/sawyer_brick_slide_v2.py
 metaworld/envs/mujoco/sawyer_xyz/v2/sawyer_button_press_topdown_multiple_v2.py
 metaworld/envs/mujoco/sawyer_xyz/v2/sawyer_button_press_topdown_v2.py
 metaworld/envs/mujoco/sawyer_xyz/v2/sawyer_button_press_topdown_wall_v2.py
@@ -963,6 +966,7 @@ metaworld/policies/sawyer_box_close_v1_policy.py
 metaworld/policies/sawyer_box_close_v2_policy.py
 metaworld/policies/sawyer_box_open_v2_policy.py
 metaworld/policies/sawyer_box_slide_v2_policy.py
+metaworld/policies/sawyer_brick_slide_v2_policy.py
 metaworld/policies/sawyer_button_press_topdown_multiple_v2_policy.py
 metaworld/policies/sawyer_button_press_topdown_v1_policy.py
 metaworld/policies/sawyer_button_press_topdown_v2_policy.py
